@@ -1,0 +1,34 @@
+{
+  "downloadedAt": "2025-11-01T09:42:05.820Z",
+  "favicon": null,
+  "images": [
+    {
+      "originalUrl": "http://www.jaeckle.com/forsale/_next/image?url=%2Fforsale%2Fimgs%2Ftime-stopwatch_s.png&w=384&q=75",
+      "localPath": "/src/assets/images/image.jpg",
+      "alt": "",
+      "width": null,
+      "height": null
+    },
+    {
+      "originalUrl": "http://www.jaeckle.com/forsale/_next/image?url=%2Fforsale%2Fimgs%2Ftime-stopwatch_s.png&w=256&q=75",
+      "localPath": "/src/assets/images/image.jpg",
+      "alt": "",
+      "width": null,
+      "height": null
+    }
+  ],
+  "metaTags": {
+    "description": "Forsale Lander",
+    "title": "jaeckle.com"
+  },
+  "originalSeoData": {
+    "title": "jaeckle.com",
+    "description": "Forsale Lander",
+    "url": "http://www.jaeckle.com/",
+    "siteName": "jaeckle.com",
+    "keywords": "",
+    "author": "",
+    "canonicalUrl": "http://www.jaeckle.com/",
+    "timestamp": "2025-11-01T09:41:41.507Z"
+  }
+}
